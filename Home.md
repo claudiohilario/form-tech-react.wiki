@@ -28,6 +28,12 @@ Componente principal, `<Form />`, com os seguintes parâmetros:
 
 ## Componentes
 
-## Validações:
+## Validações
 
-## Árvore de estados:
+## Árvore de estados
+
+## Outras
+* Arranjar uma forma opcional de persistir dados no redux.
+* Arranjar um sistema de Validações
+* Arranjar um HOC para componentes que possam estar em qualquer lado. Por exemplo fazer o onSubmit direto.
+* Arranjar uma forma para formulários complexos. Imaginemos que temos um formulário principal, e sobre ele abrem modals para selecionar outras opções. 
