@@ -8,3 +8,5 @@ Este é o componente principal do sistema dos formulários.
 |initialValues|Object| Valores Iniciais do formulário NOTA: Colocar esta propriedade em todos os componentes individualmente `value="Name"`| `{ fieldName: 'Value' }`|
 |onSubmit|Funcion|Função de Callback executada ao fazer submit|`handleOnSubmitForm = (values, error) => {}`|
 
+## Estrutura dos componentes filhos
+
