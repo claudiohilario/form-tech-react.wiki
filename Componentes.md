@@ -1,0 +1,8 @@
+# Componentes
+## Componente `<Form />`
+Este é o componente principal do sistema dos formulários.
+
+| Propriedade | Tipo | Descrição | Exemplo |
+|-------------|------|-----------|---------|
+|id           |string| Nome de Identificação fo formulário| `form-x`|
+
