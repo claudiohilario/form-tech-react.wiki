@@ -38,3 +38,5 @@ Componente principal, `<Form />`, com os seguintes parâmetros:
 * Arranjar um sistema de Validações
 * Arranjar um HOC para componentes que possam estar em qualquer lado. Por exemplo fazer o onSubmit direto.
 * Arranjar uma forma para formulários complexos. Imaginemos que temos um formulário principal, e sobre ele abrem modals para selecionar outras opções.
+
+# Componentes e Propriedades definidas.
